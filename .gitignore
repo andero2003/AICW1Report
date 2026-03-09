@@ -1,0 +1,40 @@
+# LaTeX intermediate files
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.lot
+*.lof
+*.nav
+*.snm
+
+# Editor backup/swap files
+*~
+*.swp
+*.bak
+*.tmp
+
+# Output files
+*.pdf
+*.dvi
+*.ps
+
+# Generated directories
+_build/
+latex.out/
+out/
+temp/
+cache/
+
+# macOS
+.DS_Store
+
+# VSCode
+.vscode/
